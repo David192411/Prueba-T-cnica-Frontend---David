@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Valhalla audita software para equipos de Latinoamérica.">
+  <title>Valhalla | Centro de Auditoría de Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+  
+  <header class="site-header" id="home">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Valhalla, inicio">Valhalla<span>.</span></a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#home">Inicio</a>
+        <a href="#about">Nosotros</a>
+        <a href="#services">Servicios</a>
+        <a href="#faq">Preguntas frecuentes</a>
+        <a href="#testimonials">Testimonios</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-label="Hero">
+      <div class="container hero-wrap">
+        <div class="hero-content">
+          <h1 class="hero-title">Auditoría de software para equipos de <span>Latinoamérica</span></h1>
+          <p class="hero-copy">Valhalla es un centro de auditoría de software que ayuda a las empresas a garantizar la calidad y seguridad de sus aplicaciones.</p>
+          <form class="newsletter-form" action="#faq" method="post">
+            <label for="email" class="sr-only">Correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="Ingresa tu correo electrónico" required>
+            <button type="submit">Suscribirme <span aria-hidden="true">→</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container two-columns">
+        <div class="about-content">
+          <p class="eyebrow">Nosotros</p>
+          <h2 id="about-title">El lugar perfecto para realizar tus auditorías de software</h2>
+          <p>Realizamos las mejores revisiones con herramientas humanas y automáticas para encontrar los errores, vulnerabilidades y deudas técnicas. Se te asegura la entrega de un informe completo, con un paso a paso y las prioridades para corregir los hallazgos.</p>
+          <a class="button-link" href="#services">Conoce más <span aria-hidden="true">→</span></a>
+        </div>
+
+        <figure class="code-visual">
+          <div class="code-window" aria-label="Ilustración de Valhalla Centro de Auditoría de Software">
+            <span></span><span></span><span></span>
+            <img src="Imagenes/Valhalla.jpeg" alt="Valhalla Centro de Auditoría de Software" style="width: 100%; height: auto; display: block; margin-top: 1rem; border-radius: 8px;">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container service-layout">
+        <div>
+          <p class="eyebrow">Cómo funciona</p>
+          <h2 id="services-title">Tenemos presencia en toda Latinoamérica</h2>
+          <p>Startups, áreas de TI y empresas de software confían en Valhalla para auditar sus aplicaciones y garantizar la calidad y seguridad de sus productos.</p>
+          <img src="Imagenes/Como funciona.jpeg" alt="Cómo funciona" style="width: 60%; height: auto; display: block; margin-top: 1rem; border-radius: 12px;">
+        </div>
+
+        <ul class="service-list">
+          <li>
+            <span class="service-icon" aria-hidden="true">↗</span>
+            <div>
+              <h3>Publicación</h3>
+              <p>Planeamos y revisamos cada uno de los controles más avanzados de calidad automática y humana.</p>
+              <img src="Imagenes/Publicacion.jpeg" alt="Publicación" style="width: 150px; height: auto; display: block; margin-top: 0.75rem; border-radius: 12px;">
+            </div>
+          </li>
+          <li>
+            <span class="service-icon" aria-hidden="true">◔</span>
+            <div>
+              <h3>Analítica</h3>
+              <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+              <img src="Imagenes/analitica.jpeg" alt="Analítica" style="width: 150px; height: auto; display: block; margin-top: 0.75rem; border-radius: 12px;">
+            </div>
+          </li>
+          <li>
+            <span class="service-icon" aria-hidden="true">⌘</span>
+            <div>
+              <h3>Acompañamiento</h3>
+              <p>Un auditor asignado por la compañía resuelve tus dudas y revisa contigo cada hallazgo.</p>
+              <img src="Imagenes/Acompañamiento.jpeg" alt="Acompañamiento" style="width: 150px; height: auto; display: block; margin-top: 0.75rem; border-radius: 12px;">
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div>
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2 id="faq-title">Resolvemos todas tus dudas antes de empezar</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>¿Cómo me registro en el servicio?</summary>
+            <p>Déjanos tu correo y datos que un asesor te contactará en menos de 24 horas.</p>
+          </details>
+          <details>
+            <summary>¿Qué debo preparar antes de empezar?</summary>
+            <p>Acceso de lectura a tu repositorio y una breve presentación de tu producto y sus funcionalidades.</p>
+          </details>
+          <details>
+            <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
+            <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  
+    <section class="section newsletter" aria-labelledby="newsletter-title">
+      <div class="container newsletter-grid">
+        <div>
+          <p class="eyebrow">Boletín informativo</p>
+          <h2 id="newsletter-title">¿Cómo podemos ayudarte?</h2>
+          <p>Suscríbete a nuestro boletín y recibe las actualizaciones sobre seguridad y buenas prácticas.</p>
+        </div>
+        <form class="newsletter-form" action="#testimonials" method="get">
+          <label class="sr-only" for="footer-email">Correo electrónico</label>
+          <input id="footer-email" name="newsletter-email" type="email" placeholder="tu@correo.com" autocomplete="email" required>
+          <button type="submit">Suscribirte <span aria-hidden="true">→</span></button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <p class="eyebrow">Testimonios</p>
+        <h2 id="testimonials-title">Lo que cada uno de nuestros clientes dice</h2>
+        <div class="testimonial-grid">
+          <article class="testimonial-card" id="testimonial-1">
+            <div class="avatar" aria-hidden="true">CP</div>
+            <h3>Camila Pérez</h3>
+            <p class="role">Gerente general</p>
+            <blockquote>“Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo y muy útil para solventar la novedad.”</blockquote>
+          </article>
+          <article class="testimonial-card" id="testimonial-2">
+            <div class="avatar" aria-hidden="true">JA</div>
+            <h3>Jesús Acosta</h3>
+            <p class="role">CTO</p>
+            <blockquote>“Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.”</blockquote>
+          </article>
+          <article class="testimonial-card" id="testimonial-3">
+            <div class="avatar" aria-hidden="true">MQ</div>
+            <h3>Mariana Quintero</h3>
+            <p class="role">Líder de producto</p>
+            <blockquote>“Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.”</blockquote>
+          </article>
+        </div>
+        <nav class="testimonial-nav" aria-label="Ir a un testimonio">
+          <a href="#testimonial-1">1</a>
+          <a href="#testimonial-2">2</a>
+          <a href="#testimonial-3">3</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 Valhalla. Todos los derechos reservados.</p>
+      <nav aria-label="Enlaces del pie">
+        <a href="#about">Nosotros</a>
+        <a href="#services">Servicios</a>
+        <a href="#testimonials">Testimonios</a>
+        <a href="#home">Volver arriba ↑</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -55,9 +55,9 @@ La plantilla ya sigue el recorrido del anexo: tema oscuro con acento lima, hero,
 ## Mapa de archivos
 
     plantilla-valhalla/
-    ├── index.html       estructura y contenido
     ├── css/
     │   └── styles.css   estilos y responsive
+         └── Index.html       estructura y contenido
     └── README.md        guía, comprobaciones y decisiones
 
 Si añades fotografías, crea la carpeta assets/img. Conserva las rutas relativas y usa nombres sencillos, por ejemplo assets/img/equipo-auditando.jpg.
