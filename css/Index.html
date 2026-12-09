@@ -15,13 +15,13 @@
   
   <header class="site-header" id="home">
     <div class="container nav-wrap">
-      <a class="brand" href="#home" aria-label="Valhalla, inicio">Valhalla<span>.</span></a>
+      <a class="brand" href="#home" aria-label="Valhalla, inicio">VALHALLA<span>.</span></a>
       <nav class="site-nav" aria-label="Navegación principal">
-        <a href="#home">Inicio</a>
-        <a href="#about">Nosotros</a>
-        <a href="#services">Servicios</a>
-        <a href="#faq">Preguntas Frecuentes</a>
-        <a href="#testimonials">Testimonios</a>
+        <a href="#home">INICIO</a>
+        <a href="#about">NOSOTROS</a>
+        <a href="#services">SERVICIOS</a>
+        <a href="#faq">PREGUNTAS FRECUENTES</a>
+        <a href="#testimonials">TESTIMONIOS</a>
       </nav>
     </div>
   </header>
@@ -47,7 +47,7 @@
           <p class="eyebrow">Nosotros</p>
           <h2 id="about-title">El lugar perfecto para realizar tus auditorías de software</h2>
           <p>Realizamos las mejores revisiones con herramientas humanas y automáticas para encontrar los errores, vulnerabilidades y deudas técnicas. Se te asegura la entrega de un informe completo, con un paso a paso y las prioridades para corregir los hallazgos.</p>
-          <a class="button-link" href="#services">Conoce más <span aria-hidden="true">→</span></a>
+          <a class="button-link" href="#services">Conoce mucho más <span aria-hidden="true">→</span></a>
         </div>
 
         <figure class="code-visual">
@@ -65,7 +65,7 @@
           <p class="eyebrow">Cómo funciona</p>
           <h2 id="services-title">Tenemos presencia en toda Latinoamérica</h2>
           <p>Startups, áreas de TI y empresas de software confían en Valhalla para auditar sus aplicaciones y garantizar la calidad y seguridad de sus productos.</p>
-          <img src="Imagenes/Como funciona.jpeg" alt="Cómo funciona" style="width: 60%; height: auto; display: block; margin-top: 1rem; border-radius: 12px;">
+          <img src="Imagenes/Como funciona.jpeg" alt="Cómo funciona" style="width: 50%; height: auto; display: block; margin-top: 1rem; border-radius: 12px;">
         </div>
 
         <ul class="service-list">
@@ -120,62 +120,70 @@
       </div>
     </section>
   
-    <section class="section newsletter" aria-labelledby="newsletter-title">
-      <div class="container newsletter-grid">
-        <div>
-          <p class="eyebrow">Boletín informativo</p>
-          <h2 id="newsletter-title">¿Cómo podemos ayudarte?</h2>
-          <p>Suscríbete a nuestro boletín y recibe las actualizaciones sobre seguridad y buenas prácticas.</p>
-        </div>
-        <form class="newsletter-form" action="#testimonials" method="get">
-          <label class="sr-only" for="footer-email">Correo electrónico</label>
-          <input id="footer-email" name="newsletter-email" type="email" placeholder="tu@correo.com" autocomplete="email" required>
-          <button type="submit">Suscribirte <span aria-hidden="true">→</span></button>
-        </form>
-      </div>
-    </section>
-
-    <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+    <<section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
       <div class="container">
         <p class="eyebrow">Testimonios</p>
         <h2 id="testimonials-title">Lo que cada uno de nuestros clientes dice</h2>
-        <div class="testimonial-grid">
-          <article class="testimonial-card" id="testimonial-1">
-            <div class="avatar" aria-hidden="true">CP</div>
-            <h3>Camila Pérez</h3>
-            <p class="role">Gerente general</p>
-            <blockquote>“Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo y muy útil para solventar la novedad.”</blockquote>
-          </article>
-          <article class="testimonial-card" id="testimonial-2">
-            <div class="avatar" aria-hidden="true">JA</div>
-            <h3>Jesús Acosta</h3>
-            <p class="role">CTO</p>
-            <blockquote>“Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.”</blockquote>
-          </article>
-          <article class="testimonial-card" id="testimonial-3">
-            <div class="avatar" aria-hidden="true">MQ</div>
-            <h3>Mariana Quintero</h3>
-            <p class="role">Líder de producto</p>
-            <blockquote>“Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.”</blockquote>
-          </article>
+        
+        <div class="testimonial-carousel">
+          <div class="testimonial-track">
+            <!-- Tarjetas originales -->
+            <article class="testimonial-card is-featured">
+              <div class="avatar" aria-hidden="true">CP</div>
+              <h3>Camila Pérez</h3>
+              <p class="role">Gerente general</p>
+              <blockquote>“Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo y muy útil para solventar la novedad.”</blockquote>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="avatar" aria-hidden="true">JA</div>
+              <h3>Jesús Acosta</h3>
+              <p class="role">CTO</p>
+              <blockquote>“Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.”</blockquote>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="avatar" aria-hidden="true">MQ</div>
+              <h3>Mariana Quintero</h3>
+              <p class="role">Líder de producto</p>
+              <blockquote>“Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.”</blockquote>
+            </article>
+
+            <!-- Duplicado para que el bucle infinito sea fluido -->
+            <article class="testimonial-card is-featured" aria-hidden="true">
+              <div class="avatar">LM</div>
+              <h3>Luis Martínez</h3>
+              <p class="role">Gerente TI</p>
+              <blockquote>“Esto nos ayudo con el procedimiento de los nuevos cambios en las aplicaciones que se implementaron.”</blockquote>
+            </article>
+
+            <article class="testimonial-card" aria-hidden="true">
+              <div class="avatar">SZ</div>
+              <h3>Simon zapata</h3>
+              <p class="role">lide TT</p>
+              <blockquote>“Su revisión nos ayudó a lanzar la nueva versión sin incidentes. ya hace un año no presentamos novedades al momento de lanzar la nueva version, gracias al manual”</blockquote>
+            </article>
+
+            <article class="testimonial-card" aria-hidden="true">
+              <div class="avatar">DM</div>
+              <h3>David Moreno</h3>
+              <p class="role">Líder de producto</p>
+              <blockquote>“Por fin un reporte técnico que todo el equipo entiende, ya es mucho mas facil avanzar el proyectos en mente gracias al lo estudios que nos brindan.”</blockquote>
+            </article>
+          </div>
         </div>
-        <nav class="testimonial-nav" aria-label="Ir a un testimonio">
-          <a href="#testimonial-1">1</a>
-          <a href="#testimonial-2">2</a>
-          <a href="#testimonial-3">3</a>
-        </nav>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-content">
-      <p>© 2026 Valhalla. Derechos reservados.</p>
+      <p>© 2026 VALHALLA. DERECHOS RESERVADOS.</p>
       <nav aria-label="Enlaces del pie">
-        <a href="#about">Nosotros</a>
-        <a href="#services">Servicios</a>
-        <a href="#testimonials">Testimonios</a>
-        <a href="#home">Volver al Inicio ↑</a>
+        <a href="#about">NOSOTROS</a>
+        <a href="#services">SERVICIOS</a>
+        <a href="#testimonials">TESTIMONIOS</a>
+        <a href="#home">VOLVER AL INICIO ↑</a>
       </nav>
     </div>
   </footer>
