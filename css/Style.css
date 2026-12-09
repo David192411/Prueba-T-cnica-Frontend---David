@@ -78,7 +78,7 @@ h3 { margin-bottom: .15rem; font-size: 1.05rem; }
 .testimonial-grid { display: grid; gap: 1rem; margin-top: 2rem; }
 .testimonial-card { padding: 1.4rem; border: 1px solid rgb(255 255 255 / 10%); border-radius: var(--radius-card); background: var(--color-surface); }
 .testimonial-card:first-child { background: var(--color-accent); color: var(--color-on-accent); }
-.avatar { display: grid; width: 2.7rem; height: 2.7rem; place-items: center; margin-bottom: .8rem; border-radius: 50%; background: #46526a; color: white; font-size: .7rem; font-weight: 700; }
+.avatar { display: grid; width: 2.7rem; height: 2.7rem; place-items: center; margin-bottom: .8rem; border-radius: 50%; background: #46526a; color: rgb(232, 223, 93); font-size: .7rem; font-weight: 700; }
 .testimonial-card:first-child .avatar { background: #91a869; }
 .role { color: var(--color-muted); font-size: .82rem; }
 .testimonial-card:first-child .role { color: #354225; }
